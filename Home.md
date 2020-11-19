@@ -10,5 +10,6 @@ Port 5001
 
 ** How to run the API?**
 
-change directory into functions folder--> cd functions,
-                                      --> firebase emulators:start
+change directory into functions folder
+> --> cd functions
+> --> firebase emulators:start
